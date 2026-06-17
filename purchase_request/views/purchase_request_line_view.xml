@@ -290,7 +290,7 @@
                     domain="[('qty_cancelled','>', 0.0)]"
                     string="Cancelled Quantity"
                 />
-                <group expand="0" string="Group By...">
+                <group>
                     <filter
                         name="product"
                         string="Product"
@@ -488,7 +488,7 @@
                     string="Hide cancelled lines"
                     domain="[('state', '!=', 'cancel')]"
                 />
-                <group expand="0" string="Group By">
+                <group>
                     <filter
                         name="order_reference"
                         string="Order Reference"
