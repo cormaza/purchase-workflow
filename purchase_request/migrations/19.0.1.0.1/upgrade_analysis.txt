@@ -1,0 +1,5 @@
+---Models in module 'purchase_request'---
+---Fields in module 'purchase_request'---
+purchase_request / purchase.request         / group_id (many2one)           : DEL relation: procurement.group
+---XML records in module 'purchase_request'---
+NEW res.groups.privilege: purchase_request.res_groups_privilege_purchase_request
