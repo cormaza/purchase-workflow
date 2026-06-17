@@ -1,0 +1,7 @@
+---Models in module 'purchase_request'---
+---Fields in module 'purchase_request'---
+purchase_request / product.template         / purchase_request (boolean)    : needs conversion to v18-style company dependent
+purchase_request / purchase.request         / failed_message_ids (one2many) : DEL relation: mail.message
+purchase_request / purchase.request.line    / analytic_distribution_search (json): DEL stored: False
+purchase_request / purchase.request.line    / failed_message_ids (one2many) : DEL relation: mail.message
+---XML records in module 'purchase_request'---

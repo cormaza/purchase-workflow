@@ -1,0 +1,4 @@
+---Models in module 'purchase_order_type'---
+---Fields in module 'purchase_order_type'---
+---XML records in module 'purchase_order_type'---
+---nothing has changed in this module--

@@ -1,0 +1,4 @@
+---Models in module 'purchase_force_invoiced'---
+---Fields in module 'purchase_force_invoiced'---
+---XML records in module 'purchase_force_invoiced'---
+NEW res.groups: purchase_force_invoiced.group_force_invoiced
